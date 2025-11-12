@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Sports Direct</div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Productos</a></li>
+                <li><a href="#">Ofertas</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <div class="buscador">
+            <input type="text" placeholder="Buscar producto...">
+        </div>
+    </header>
+    <main>
+    <!-- Sección de inicio -->
+    <section id="inicio" class="inicio">
+        <div class="contenido-inicio">
+            <h1>Bienvenid@ a Sports Direct</h1>
+            <p>Somos tu destino principal para la ropa deportiva de alto rendimiento. En Sports Direct, entendemos que tu equipo es una extensión de tu esfuerzo. Por eso, seleccionamos cuidadosamente indumentaria y calzado con la última tecnología textil, diseñados para maximizar tu entrenamiento, mejorar tu marca personal y resistir cualquier desafío. Si buscas calidad profesional y las marcas que te llevan al siguiente nivel, ¡estás en el lugar correcto!</p>
+            <a href="#productos" class="btn">Ver productos</a>
+        </div>
+    </section>
+</main>
+<!-- Sección de productos -->
+<section id="productos" class="productos">
+    <h2>Nuestros Productos</h2>
+
+    <div class="contenedor-productos">
+
+        <div class="producto">
+            <img src="camisassss.img.png" alt="Producto 1">
+            <h3>Camiseta deportiva</h3>
+            <p>$15.00</p>
+            <button>Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="zapato.img.png" alt="Producto 2">
+            <h3>Tenis casuales</h3>
+            <p>$45.00</p>
+            <button>Agregar al carrito</button>
+        </div>
+
+        <div class="producto">
+            <img src="audifono.img.png" alt="Producto 3">
+            <h3>Audífonos inalámbricos</h3>
+            <p>$25.00</p>
+            <button>Agregar al carrito</button>
+        </div>
+</section>
+</main>
+<!-- Sección de ofertas -->
+<section id="ofertas" class="ofertas">
+    <h2>Ofertas Especiales</h2>
+
+    <div class="contenedor-ofertas">
+
+        <div class="oferta">
+            <span class="etiqueta-descuento">-20%</span>
+            <img src="reloj.img.png" alt="Producto en oferta 1">
+            <h3>Reloj inteligente</h3>
+            <p class="precio-anterior">$50.00</p>
+            <p class="precio-nuevo">$40.00</p>
+            <button>Comprar ahora</button>
+        </div>
+
+        <div class="oferta">
+            <span class="etiqueta-descuento">-15%</span>
+            <img src="audifono.img.png" alt="Producto en oferta 2">
+            <h3>Auriculares Pro</h3>
+            <p class="precio-anterior">$60.00</p>
+            <p class="precio-nuevo">$51.00</p>
+            <button>Comprar ahora</button>
+        </div>
+
+        <div class="oferta">
+            <span class="etiqueta-descuento">-25%</span>
+            <img src="reloj.img.png" alt="Producto en oferta 3">
+            <h3>Reloj inteligente LTE</h3>
+            <p class="precio-anterior">$80.00</p>
+            <p class="precio-nuevo">$60.00</p>
+            <button>Comprar ahora</button>
+        </div>
+
+    </div>
+</section>
+</main>
+<!-- Sección de contacto -->
+<section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p>¿Tienes dudas o comentarios? Escríbenos y te responderemos lo antes posible.</p>
+
+    <form class="formulario-contacto" action="#" method="post">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="correo" placeholder="Tu correo electrónico" required>
+        <textarea name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit">Enviar mensaje</button>
+    </form>
+</section>
+
+</body>
+</html>
